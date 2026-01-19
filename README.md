@@ -3,7 +3,7 @@
 2D игра на Unity.
 
 ## Версия Unity
-Unity 2022.3 LTS
+Unity 6000.2.15f1
 
 ## Запуск проекта
 1. Открыть Unity Hub
